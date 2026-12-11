@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f3ec">
+  <meta name="description" content="Pick a game and jump into a quick arcade match.">
+  <title>Hgames.org | Tiny Arcade</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="Hgames.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="arcade-shell">
+    <header class="topbar">
+      <a class="wordmark" href="Hgames.html" aria-label="Hgames home"><span class="brand-mark">H</span> Hgames<span class="wordmark-dot">.org</span></a>
+      <span class="topbar-note"><span class="status-dot"></span> THE MINI ARCADE <span class="divider">/</span> 02 GAMES</span>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span>PRESS PLAY</span> · PICK YOUR MATCH</p>
+        <h1 id="page-title">A little play<br>goes a <span>long way.</span></h1>
+        <p class="intro-description">Two quick games. No downloads, no waiting. Just pick a side and see what happens.</p>
+      </div>
+      <div class="intro-stamp" aria-hidden="true"><span>INSERT<br>GOOD<br>MOOD</span><i>✳</i></div>
+      <span class="intro-index" aria-hidden="true">01 — 02</span>
+    </section>
+
+    <section class="games-section" aria-labelledby="games-title">
+      <div class="section-heading">
+        <h2 id="games-title">Choose your game</h2>
+        <span>YOUR NEXT 5 MINUTES</span>
+      </div>
+
+      <div class="game-grid">
+        <a class="game-card coin-card" href="heads-tails-game.html" aria-label="Play Heads or Tails">
+          <div class="game-art coin-art" aria-hidden="true">
+            <span class="art-tag">01 <i>///</i> LUCK</span>
+            <span class="orbit orbit-one"></span>
+            <span class="orbit orbit-two"></span>
+            <span class="coin coin-back">T</span>
+            <span class="coin coin-front">H</span>
+            <span class="art-caption">CALL IT.</span>
+          </div>
+          <div class="card-details">
+            <div class="card-title-group"><span class="game-number">GAME 01</span><h3>Heads or Tails</h3></div>
+
+            <p>Trust your gut. Pick a side and flip for it.</p>
+            <div class="card-meta"><span>GAME</span><span class="meta-separator">·</span><span>SINGLE PLAYER</span><span class="meta-spacer"></span><span class="play-label">PLAY NOW <b>→</b></span></div>
+          </div>
+        </a>
+
+        <a class="game-card hands-card" href="rock-paper-scissors-game.html" aria-label="Play Rock Paper Scissors">
+          <div class="game-art hands-art" aria-hidden="true">
+            <span class="art-tag">02 <i>///</i> SHOWDOWN</span>
+            <div class="hands-stage">
+              <span class="hand-tile"><img src="images/rock-hand-sign.jpg" alt="rock hand sign"></span>
+              <span class="versus">VS</span>
+              <span class="hand-tile paper-hand"><img src="images/paper-hand-sign.jpg" alt="paper hand sign"></span>
+              <span class="hand-tile scissors-hand"><img src="images/scissor-hand-sign.jpg" alt="scissor hand sign"></span>
+            </div>
+            <span class="art-caption">BEST OF LUCK</span>
+          </div>
+          <div class="card-details">
+            <div class="card-title-group"><span class="game-number">GAME 02</span><h3>Rock Paper Scissors</h3></div>
+
+            <p>Three moves. One opponent. Make yours count.</p>
+            <div class="card-meta"><span>BOT</span><span class="meta-separator">·</span><span>2 PLAYERS</span><span class="meta-spacer"></span><span class="play-label">PLAY NOW <b>→</b></span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="page-footer"><span>Hgames.org <b>©</b> 2026</span><span>HGAMES.org NAME FOR A SPECIAL REASON</span><span class="footer-spark">✳</span></footer>
+  </main>
+</body>
+</html>

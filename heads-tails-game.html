@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heads or Tails</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="heads-tails-games.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="wordmark" href="Hgames.html" aria-label="Hgames home"><span class="brand-mark">H</span> Hgames<span class="wordmark-dot">.org</span></a>
+      <span class="topbar-note"><span class="status-dot"></span> THE MINI ARCADE <span class="divider">/</span> Flip the coin</span>
+    </header>
+
+    <header class="game-header">
+      <p class="eyebrow">LUCK / 50·50</p>
+      <h1>Heads <span>or</span> Tails</h1>
+    </header>
+
+    <section class="game-board" aria-label="Heads or tails game">
+      <div class="board-status">
+        <span><i></i> READY</span>
+        <span class="round-label">PICK A SIDE</span>
+      </div>
+
+      <div class="coin-stage">
+        <div class="coin" aria-label="Coin" role="img">
+          <div class="coin-inner">
+            <div class="coin-face coin-front">
+              <span class="coin-mark">H</span>
+            </div>
+            <div class="coin-face coin-back">
+              <span class="coin-mark">T</span>
+            </div>
+          </div>
+        </div>
+        <p class="message" aria-live="polite">Make your call</p>
+      </div>
+
+      <div class="choice-panel">
+        <p class="choice-label">Choose your side</p>
+        <div class="play-btns">
+          <button class="heads" title="Click 'h' to pick heads" type="button">
+            <span class="button-mark">H</span>
+            <span>Heads</span>
+          </button>
+          <button class="tails" title="Click 't' to pick tails" type="button">
+            <span class="button-mark">T</span>
+            <span>Tails</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="scoreboard" aria-labelledby="score-title">
+      <div>
+        <p class="score-kicker">MATCH RECORD</p>
+        <h2 id="score-title">Scoreboard</h2>
+      </div>
+      <div class="score-values">
+        <div class="score-box wins-score">
+          <strong class="wins-score-blank"></strong>
+          <span>Wins</span>
+        </div>
+        <div class="score-box loss-score">
+          <strong class="losses-score-blank"></strong>
+          <span>Losses</span>
+        </div>
+        <button class="reset-score" type="button" title="Alt + x to reset your score" aria-label="Reset score">
+          <span aria-hidden="true">↻</span>
+          <span>Reset</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="heads-tails-games.js"></script>
+</body>
+</html>

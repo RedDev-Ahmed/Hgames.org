@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="rock-paper-scissors-game.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gabriela&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="wordmark" href="Hgames.html" aria-label="Hgames home"><span class="brand-mark">H</span> Hgames<span class="wordmark-dot">.org</span></a>
+      <span class="topbar-note"><span class="status-dot"></span> THE MINI ARCADE <span class="divider">/</span> Rock Paper Scissors</span>
+    </header>
+
+    <header class="game-header">
+      <p class="eyebrow">ARCADE MATCH <span>NO. 01</span></p>
+      <h1>Rock <span>Paper</span> Scissors</h1>
+      <p class="main-para">A tiny showdown against the bot.</p>
+    </header>
+
+    <section class="match-panel" aria-label="Rock paper scissors match">
+      <div class="match-topline">
+        <span class="round-label">ROUND <span class="round-count">1</span></span>
+        <p>Choose your move</p>
+        <span class="ready-label"><span></span> READY</span>
+      </div>
+
+      <div class="matchup">
+        <div class="player-label">
+          <img class="bot-head" src="images/bot-head.png" alt="Pixel robot avatar">
+          <div><span>OPPONENT</span><strong>Bot</strong></div>
+        </div>
+        <div class="image-container" aria-label="Rock versus rock">
+          <div class="hand-frame"><img class="left-hand-sign" src="images/rock-hand-sign.jpg" alt="A hand making a rock sign"></div>
+          <span class="versus">VS</span>
+          <div class="hand-frame"><img class="right-hand-sign" src="images/rock-hand-sign.jpg" alt="A hand making a rock sign"></div>
+        </div>
+        <div class="player-label opponent-label">
+          <div><span class="player-name">PLAYER 1</span><strong>YOU</strong></div>
+          <img class="human-head" src="images/human-head.png" alt="Player avatar">
+        </div>
+      </div>
+
+      <fieldset class="move-selector">
+        <div class="move-options">
+          <input class="move-input" type="radio" name="move" id="move-rock">
+          <label class="move-option rock-btn" title="Click 'r' to go with rock" for="move-rock"><span class="move-key">R</span><span>Rock</span></label>
+          <input class="move-input" type="radio" name="move" id="move-paper">
+          <label class="move-option paper-btn" title="Click 'p' to go with paper" for="move-paper"><span class="move-key">P</span><span>Paper</span></label>
+          <input class="move-input" type="radio" name="move" id="move-scissors">
+          <label class="move-option scissor-btn" title="Click 's' to go with scissors" for="move-scissors"><span class="move-key">S</span><span>Scissors</span></label>
+        </div>
+        <p class="move-readout" aria-live="polite">
+          <span class="selection-default">Select a move to lock in your pick.</span>
+          <span class="selection-rock">Your pick: Rock</span>
+          <span class="selection-paper">Your pick: Paper</span>
+          <span class="selection-scissors">Your pick: Scissors</span>
+        </p>
+      </fieldset>
+    </section>
+
+    <section class="scoreboard" aria-labelledby="score-title">
+      <div class="score-heading">
+        <p class="eyebrow">MATCH RECORD</p>
+        <h2 id="score-title">Scoreboard</h2>
+      </div>
+      <div class="score-list">
+        <p class="score-item wins-score"><span>Wins</span><strong class="wins">0</strong></p>
+        <p class="score-item losses-score"><span>Losses</span><strong class="losses">0</strong></p>
+        <p class="score-item ties-score"><span>Ties</span><strong class="ties">0</strong></p>
+        <button class="reset-score" type="button" aria-label="Reset match score">
+          <img src="images/delete-icon.png" title="Alt + x to reset your score" alt="reset score button">
+        </button>
+      </div>
+    </section>
+
+    <footer class="game-footer"><span>BEST OF LUCK</span><span>PLAYER vs MACHINE</span></footer>
+  </main>
+
+  <script src="rock-paper-scissors-game.js"></script>
+</body>
+</html>
