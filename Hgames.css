@@ -120,7 +120,7 @@ h1 span { color: #e9684b; }
 .section-heading h2 { margin: 0; font-size: 18px; font-weight: 800; }
 .section-heading > span { color: #81877d; font-size: 9px; }
 
-.game-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.game-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .game-card { min-width: 0; display: block; overflow: hidden; background: #fbfbf6; border: 1px solid #d5d8ce; text-decoration: none; transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease; }
 .game-card:hover { transform: translateY(-4px); border-color: #9da694; box-shadow: 0 12px 24px #26332712; }
 .game-card:focus-visible { outline: 3px solid #e9684b; outline-offset: 4px; }
@@ -128,6 +128,15 @@ h1 span { color: #e9684b; }
 .game-art { position: relative; height: 208px; overflow: hidden; }
 .coin-art { background: var(--teal); }
 .hands-art { background: var(--acid); }
+.gta-art { background: #172d35; }
+.gta-thumbnail { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(7px) saturate(.88); transform: scale(1.035); transition: filter 180ms ease, transform 180ms ease; }
+.gta-shade { position: absolute; inset: 0; z-index: 1; background: rgba(10, 24, 27, .28); }
+.gta-coming-soon { position: absolute; z-index: 3; left: 50%; top: 54%; width: calc(100% - 28px); transform: translate(-50%, -50%); color: #fff7bc; text-align: center; text-shadow: 3px 3px 0 #b64e50, -1px -1px 0 #183f44, 5px 7px 12px rgba(0, 0, 0, .72); font-family: "Manrope", sans-serif; font-size: 35px; line-height: .95; font-weight: 800; }
+.gta-card { cursor: pointer; }
+.gta-card:hover .gta-thumbnail { filter: blur(8.5px) saturate(.78); transform: scale(1.065); }
+.gta-card:focus-visible { outline: 3px solid #e9684b; outline-offset: 4px; }
+.notify-label { color: #c14f43; font-size: 9px; font-weight: 500; }
+.notify-label b { margin-left: 4px; color: #e9684b; font-size: 11px; }
 .art-tag { position: absolute; top: 15px; left: 17px; z-index: 2; font-size: 9px; font-weight: 500; }
 .art-tag i { margin: 0 6px; color: #687560; font-style: normal; }
 .art-caption { position: absolute; right: 16px; bottom: 13px; z-index: 2; font-size: 9px; }
@@ -164,6 +173,12 @@ h1 span { color: #e9684b; }
 .page-footer b { color: #e9684b; font-weight: 400; font-size: 15px; }
 .footer-spark { color: #e9684b; font-family: sans-serif; font-size: 19px; }
 
+@media (max-width: 900px) {
+	.game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.gta-card { grid-column: 1 / -1; }
+	.gta-card .game-art { height: 220px; }
+}
+
 @media (max-width: 700px) {
 	.arcade-shell { width: min(100% - 36px, 520px); }
 	.topbar { height: 64px; }
@@ -176,6 +191,8 @@ h1 span { color: #e9684b; }
 	.intro-stamp i { right: -5px; bottom: -7px; font-size: 22px; }
 	.game-grid { grid-template-columns: 1fr; gap: 14px; }
 	.game-art { height: 190px; }
+	.gta-card { grid-column: auto; }
+	.gta-coming-soon { width: calc(100% - 20px); font-size: 50px; }
 	.games-section { padding-top: 23px; }
 	.page-footer { font-size: 8px; }
 }
