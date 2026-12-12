@@ -33,7 +33,7 @@ function randomMove() {
 };
 
 function scoreIncrement() {
-  if(guess === playerChoice) {
+  if(guess !== playerChoice) {
     score.wins++;
     storedScore();
     setTimeout(() => {
