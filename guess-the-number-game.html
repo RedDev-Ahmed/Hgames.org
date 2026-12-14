@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f4ed">
+  <title>Number Club | Guess the Number</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="guess-the-number-game.css">
+  <script src="guess-the-number-game.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="index.html" aria-label="Hgames home"><span class="brand-mark">H</span> Hgames<span class="wordmark-dot">.org</span></a>
+      <span class="topbar-note"><span class="status-dot"></span> GUESS NUMBER</span>
+    </header>
+    
+    <header class="game-header">
+      <p class="eyebrow">ARCADE MATCH <span>NO. 03</span></p>
+      <h1 id="game-title">Guess <span>the Number</span></h1>
+      <p class="main-para">There's a number on our mind. Make a guess.</p>
+    </header>
+
+    <section class="game-layout" aria-labelledby="game-title">
+      <section class="game-panel" aria-label="Number guessing game">
+        <div class="rule-note">
+          <span class="rule-icon" aria-hidden="true">i</span>
+          <p>Pick a whole number from <strong>1 to 100</strong>. You get <strong>7 guesses</strong>.</p>
+        </div>
+        <div class="panel-topline">
+          <div class="round-stats" aria-label="Round statistics">
+            <span class="round-stat"><span class="stat-label">ROUND</span><span class="round-number">1</span>, </span>
+            <span class="round-stat wins"><span class="win-count">0</span><span class="stat-label">Wins</span>, </span>
+            <span class="round-stat failed"><span class="fail-count">0</span><span class="stat-label">failed</span></span>
+          </div>
+          <span class="attempt-badge">7 GUESSES</span>
+        </div>
+
+        <div class="number-art" aria-hidden="true">
+          <span class="number-shadow">?</span>
+          <span class="number-orbit orbit-one"></span>
+          <span class="number-orbit orbit-two"></span>
+          <span class="number-spark spark-one">+</span>
+          <span class="number-spark spark-two">·</span>
+        </div>
+
+        <div class="guess-area">
+          <label class="input-label" for="numInput">Your guess</label>
+          <div class="guess-controls">
+            <input type="number" class="num-input" min="1" max="100" step="1" inputmode="numeric" placeholder="Guess what you think" autocomplete="off">
+            <button id="submitBtn" type="button">Guess <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+
+        <div class="panel-bottom">
+          <p class="moves-para">GUESSES USED <span id="moves">0</span><span class="moves-limit"> / 7</span></p>
+          <p id="message"></p>
+          <button id="generateBtn" type="button"><span aria-hidden="true">↻</span> New round</button>
+        </div>
+      </section>
+    </section>
+
+    <footer class="page-footer">
+      <span>Hgames.org GAMES</span>
+      <span class="footer-rule" aria-hidden="true"></span>
+      <span>NUMBERS NEVER LIE</span>
+    </footer>
+  </main>
+
+  <script src="guess-the-number-game.js" defer></script>
+</body>
+</html>
