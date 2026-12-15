@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List | Hgames.org</title>
+  <link rel="stylesheet" href="todo-list.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="index.html" aria-label="Hgames home"><span class="brand-mark">H</span> Hgames<span class="wordmark-dot">.org</span></a>
+    <span class="topbar-note"><span class="status-dot"></span> TO DO TASK</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="welcome" aria-labelledby="page-title">
+      <p class="eyebrow">MY PERSONAL TASK LIST</p>
+      <h1 id="page-title">One task<br><span>at a time.</span></h1>
+      <p class="main-para">Make room for what matters. Add a task, take it as it comes, and keep your day moving.</p>
+    </section>
+
+    <section class="task-workspace" aria-labelledby="tasks-title">
+      <div class="workspace-heading">
+        <div>
+          <p class="eyebrow">THE PLAN</p>
+          <h2 id="tasks-title">Today's tasks</h2>
+        </div>
+        <span class="workspace-mark" aria-hidden="true">↘</span>
+      </div>
+
+      <div class="task-entry">
+        <input type="text" class="task-input" placeholder="What needs doing?" aria-label="New task">
+        <input type="date" class="due-date-input">
+        <button class="add-task-button" type="button">Add <span aria-hidden="true">+</span></button>
+      </div>
+
+      <div class="task-list" aria-live="polite"></div>
+      <p class="empty-task-message">No task here, write quick a task!</p>
+      <p class="workspace-footer">A clear list means you are lazy.</p>
+    </section>
+  </main>
+
+  <script src="todo-list.js"></script>
+</body>
+</html>
