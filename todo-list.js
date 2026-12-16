@@ -59,7 +59,7 @@ const renderTasks = () => {
   updateEmptyMessage();
 };
 
-addBtn.addEventListener("click", () => {
+function addTask() {
   const name = inputField.value.trim();
 
   if (name === "") {
@@ -71,6 +71,10 @@ addBtn.addEventListener("click", () => {
   renderTasks();
   inputField.value = "";
   dueDateInput.value = "";
+}
+
+addBtn.addEventListener("click", () => {
+  addTask();
 });
 
 list.addEventListener("click", (event) => {
@@ -80,5 +84,9 @@ list.addEventListener("click", (event) => {
     renderTasks();
   }
 });
+
+inputField.addEventListener('keydown', e => {
+  if(e.key === "Enter") addTask();
+})
 
 renderTasks();
