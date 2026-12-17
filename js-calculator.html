@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Calculator | Hgames.org</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="js-calculator.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="wordmark" href="index.html" aria-label="Hgames home"><span class="brand-mark">H</span> Hgames<span class="wordmark-dot">.org</span></a>
+      <span class="topbar-note"><span class="status-dot"></span> QUICK CALCULATOR</span>
+    </header>
+
+    <header class="game-header">
+      <p class="eyebrow">NUMBER TOOL <span>NO. 04</span></p>
+      <h1>Basic <span>Calculator</span></h1>
+      <p class="main-para">Add, subtract, multiply and divide.</p>
+    </header>
+
+    <section class="calculator" aria-label="Basic calculator">
+      <p class="calculator-tag">HGAMES CALCULATOR</p>
+      <div class="calculator-display" aria-live="polite">
+        <span class="display-expression">0</span>
+        <input type="text" class="display-value" placeholder="0" readonly>
+      </div>
+
+      <div class="calculator-grid">
+        <button class="calc-key key-clear" type="button" data-action="clear" aria-keyshortcuts="Escape C">AC</button>
+        <button class="calc-key key-delete" type="button" aria-label="Delete last number" aria-keyshortcuts="Backspace Delete">DEL</button>
+        <button class="calc-key key-operation" type="button" onclick="takePercent()" aria-keyshortcuts="%">%</button>
+        <button class="calc-key key-operation" type="button" onclick="KeyEvent('/')" aria-keyshortcuts="/">÷</button>
+
+        <button class="calc-key" onclick="KeyEvent('7')" aria-keyshortcuts="7">7</button>
+        <button class="calc-key" onclick="KeyEvent('8')" aria-keyshortcuts="8">8</button>
+        <button class="calc-key" onclick="KeyEvent('9')" aria-keyshortcuts="9">9</button>
+        <button class="calc-key key-operation" onclick="KeyEvent('*')" aria-keyshortcuts="*">×</button>
+
+        <button class="calc-key" onclick="KeyEvent('4')" aria-keyshortcuts="4">4</button>
+        <button class="calc-key" onclick="KeyEvent('5')" aria-keyshortcuts="5">5</button>
+        <button class="calc-key" onclick="KeyEvent('6')" aria-keyshortcuts="6">6</button>
+        <button class="calc-key key-operation" onclick="KeyEvent('-')" aria-keyshortcuts="-">−</button>
+
+        <button class="calc-key" type="button" onclick="KeyEvent('1')" aria-keyshortcuts="1">1</button>
+        <button class="calc-key" type="button" onclick="KeyEvent('2')" aria-keyshortcuts="2">2</button>
+        <button class="calc-key" type="button" onclick="KeyEvent('3')" aria-keyshortcuts="3">3</button>
+        <button class="calc-key key-operation" type="button" onclick="KeyEvent('+')" aria-keyshortcuts="+">+</button>
+
+        <button class="calc-key key-zero" onclick="KeyEvent('0')" aria-keyshortcuts="0">0</button>
+        <button class="calc-key point-key" onclick="KeyEvent('.')" aria-keyshortcuts=".">.</button>
+        <button class="calc-key key-equals" aria-keyshortcuts="Enter =">=</button>
+      </div>
+    </section>
+
+    <footer class="game-footer"><span>KEEP COUNTING</span><span>TIP : X××n = X<sup>n</sup></span><span>Hgames.org</span></footer>
+  </main>
+
+  <script src="js-calculator.js"></script>
+</body>
+</html>

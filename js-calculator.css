@@ -1,0 +1,302 @@
+:root {
+  color-scheme: light;
+  font-family: "Manrope", "Pixelify Sans", sans-serif;
+  color: #172a27;
+  background: #f3f5ed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #172a27;
+  --muted: #64736c;
+  --paper: #fffef9;
+  --line: #d7ded4;
+  --blue: #4779ed;
+  --coral: #f27657;
+  --lime: #d7f56a;
+  --acid: #d9ff5e;
+  --danger: #f25757;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0 24px 24px;
+  background-image: linear-gradient(#172a2708 1px, transparent 1px), linear-gradient(90deg, #172a2708 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.game-shell {
+  width: min(100%, 960px);
+  margin: 0 auto;
+}
+
+.topbar {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0;
+  flex: 0 0 auto;
+  font-family: "Manrope", sans-serif;
+  color: black;
+}
+
+.brand-mark {
+  display: grid;
+  width: 29px;
+  aspect-ratio: 1;
+  place-items: center;
+  background: var(--ink);
+  color: var(--acid);
+  font-size: 15px;
+}
+
+.wordmark-dot { color: #f05e41; margin-left: -9px; }
+
+.topbar-note,
+.eyebrow,
+.game-footer {
+  font-family: "DM Mono", monospace;
+  letter-spacing: 0;
+}
+
+.topbar-note {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  color: #58625a;
+  text-align: right;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #64a77d;
+  box-shadow: 0 0 0 3px #64a77d24;
+}
+
+.game-header { text-align: center; }
+
+.eyebrow {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.game-header .eyebrow span {
+  color: var(--coral);
+  margin-left: 8px;
+}
+
+h1 {
+  margin: 12px 0 5px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(25px, 7vw, 50px);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+h1 span { color: var(--blue); }
+
+.main-para {
+  margin: 0 0 27px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.calculator {
+  width: min(100%, 460px);
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fafbf6;
+  box-shadow: 0 12px 35px #172a2710;
+  animation: arrive 500ms ease-out both;
+}
+
+.calculator-tag {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0 16px;
+  background: none;
+  color: rgb(182, 182, 182);
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.calculator-display {
+  min-height: 132px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 22px 24px 18px;
+  border-bottom: 1px solid var(--line);
+  background: #fafbf6;
+  text-align: right;
+}
+
+.display-expression {
+  min-height: 18px;
+  color: var(--muted);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  transform: translateY(0);
+}
+
+.display-value {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 48px;
+  line-height: 1;
+  /* text-overflow: ellipsis; */
+  border: none;
+  background: none;
+  text-align: right;
+  pointer-events: none;
+  transition: all 0ms;
+}
+
+.display-value::placeholder {
+  color: black;
+}
+
+.display-error {
+  color: red;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  padding: 11px 0;
+  line-height: 1;
+  /* text-overflow: ellipsis; */
+  border: none;
+  background: none;
+  text-align: right;
+  pointer-events: none;
+}
+
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+}
+
+.calc-key {
+  min-height: 72px;
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease, transform 140ms ease;
+}
+
+.point-key {
+  font-size: 22px;
+}
+
+.calc-key:active { transform: scale(0.96); }
+.calc-key:focus-visible { position: relative; z-index: 2; outline: 3px solid var(--blue); outline-offset: -3px; }
+
+.key-clear { color: var(--danger); font-weight: 700; }
+.key-operation { background: #edf1ff; color: var(--blue); font-size: 20px; }
+.key-zero { grid-column: span 2; }
+.key-equals { background: var(--ink); color: var(--acid); font-size: 22px; }
+
+.game-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  color: #89948e;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.game-footer span:nth-child(2) {
+  font-size: 12px;
+}
+
+@keyframes arrive {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (hover: hover) {
+  .calc-key:hover { background: #f1f3ec; }
+  .key-equals:hover { background: #29433e; }
+  .key-operation:hover { background: #e2e8ff; }
+
+}
+
+@media (max-width: 600px) {
+  body { padding: 18px 12px 18px; }
+  .topbar { height: 64px; margin-bottom: 14px; }
+  .topbar-note { max-width: 130px; }
+  h1 { font-size: 38px; }
+  .main-para { margin-bottom: 20px; }
+
+  .calculator-display {
+    min-height: 148px;
+    padding: 22px 18px 18px;
+  }
+
+  .display-value { 
+    font-size: 46px;
+  }
+
+  .calculator-grid {
+    min-height: calc(100vh - 397px);
+    grid-auto-rows: minmax(70px, 1fr);
+  }
+
+  .calc-key {
+    min-height: 70px;
+    height: 100%;
+  }
+
+  .game-footer span:nth-child(2) {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 380px) {
+  .game-header .eyebrow { font-size: 9px; }
+  h1 { font-size: 34px; }
+  .calculator-display { min-height: 128px; }
+  .display-value { font-size: 40px; }
+  .calculator-grid { grid-auto-rows: minmax(62px, 1fr); }
+  .calc-key { min-height: 62px; }
+  .display-error { padding: 6.5px 0; }
+}
